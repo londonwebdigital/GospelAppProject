@@ -1,0 +1,31 @@
+[
+  {
+    "id": "lost-to-grounded",
+    "title": "From Lost to Grounded",
+    "description": "A 7-day path to slow down, breathe, and regain clarity.",
+    "isUnlocked": true,
+    "daysCount": 7,
+    "days": [
+      {
+        "day": 1,
+        "title": "Breathe and name it",
+        "body": "Pause. Breathe. Name one feeling without judgment.",
+        "prompt": "What feeling needs a name right now?",
+        "reveal": {
+          "level0": "Pause and name one feeling without judgment.",
+          "level1": "Naming your feeling is a courageous first step.",
+          "level2": "Words of Life: “A calm heart makes space for truth.”",
+          "level3": "Bible (Psalm 46:10): “Be still, and know that I am God.”"
+        }
+      }
+    ]
+  },
+  {
+    "id": "anxious-to-anchored",
+    "title": "From Anxious to Anchored",
+    "description": "Coming soon",
+    "isUnlocked": false,
+    "daysCount": 7,
+    "days": []
+  }
+]

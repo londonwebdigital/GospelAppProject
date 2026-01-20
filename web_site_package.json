@@ -1,0 +1,5 @@
+
+{
+  "deprecated": true,
+  "note": "The Next.js site now lives in /web/site. Use that folder for npm install and npm run dev."
+}

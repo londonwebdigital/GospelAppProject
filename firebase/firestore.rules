@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /dailyMessages/{doc} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /paths/{doc} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /paths/{pathId}/days/{dayId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /wisdom/{doc} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /appConfig/{doc} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /journalEntries/{entryId} {
+      allow create: if request.auth != null && request.auth.uid == request.resource.data.userId;
+      allow read, update, delete: if request.auth != null && request.auth.uid == resource.data.userId;
+    }
+  }
+}

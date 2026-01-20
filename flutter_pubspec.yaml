@@ -1,0 +1,3 @@
+
+# Deprecated root pubspec. The Flutter app now lives in /app/mobile.
+# Run from there: flutter pub get && flutter run

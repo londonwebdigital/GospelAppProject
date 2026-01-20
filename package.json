@@ -1,0 +1,11 @@
+{
+  "name": "bridge-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix web/site run dev",
+    "web:install": "npm --prefix web/site install",
+    "web:dev": "npm --prefix web/site run dev",
+    "firebase:install": "npm --prefix firebase install",
+    "firebase:seed": "npm --prefix firebase run seed"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+.next
+coverage
+.dart_tool
+build
+.flutter-plugins
+.flutter-plugins-dependencies
+*.log
+.DS_Store
