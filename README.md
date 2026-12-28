@@ -1,4 +1,4 @@
-# Bridge — Faith-rooted, calm-first companion
+# Discover More to Life — Faith-rooted, calm-first companion
 
 Bridge is a gentle journey from pain → clarity → purpose → faith. The experience starts neutral and calm, and users control how much is revealed through the Reveal System.
 
